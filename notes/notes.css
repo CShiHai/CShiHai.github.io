@@ -1,11 +1,9 @@
 :root {
   color-scheme: light;
-  --paper: #f2f0e9;
-  --ink: #191c1a;
-  --sage: #344c3b;
-  --line: #c8c9bd;
-  --serif: "Iowan Old Style", "Baskerville", "Times New Roman", "Songti SC", "Noto Serif CJK SC", "SimSun", serif;
-  --mono: "SFMono-Regular", Consolas, monospace;
+  --paper: #fff;
+  --ink: #222;
+  --link: #174a7c;
+  --line: #ddd;
 }
 
 * { box-sizing: border-box; }
@@ -14,69 +12,55 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--serif);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
 a {
-  color: var(--sage);
+  color: var(--link);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.18em;
 }
 
-a:focus-visible { outline: 2px solid var(--sage); outline-offset: 4px; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
 
 .note-bar {
-  width: min(1120px, calc(100% - 40px));
+  width: min(740px, calc(100% - 40px));
   margin-inline: auto;
-  padding-block: 26px;
+  padding-block: 18px;
   border-bottom: 1px solid var(--line);
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 16px;
   flex-wrap: wrap;
-  font: 500 0.78rem/1.4 var(--mono);
+  font-size: 0.9rem;
 }
 
-.note-back { text-decoration: none; }
-.note-back:hover { text-decoration: underline; }
 .note-languages { display: flex; align-items: center; gap: 16px; }
-.note-languages [aria-current] {
-  background: var(--sage);
-  color: var(--paper);
-  border-radius: 3px;
-  padding: 6px 9px;
-}
+.note-languages [aria-current] { font-weight: 600; }
 
 .note-main {
-  width: min(760px, calc(100% - 40px));
+  width: min(740px, calc(100% - 40px));
   margin-inline: auto;
-  padding-block: clamp(48px, 8vw, 96px) 80px;
-  font-size: clamp(1.04rem, 1rem + 0.3vw, 1.2rem);
-  line-height: 1.75;
+  padding-block: 28px 48px;
+  line-height: 1.7;
   overflow-wrap: anywhere;
 }
 
 .note-label {
-  color: var(--sage);
-  font: 500 0.74rem/1.5 var(--mono);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  color: #555;
+  font-size: 0.9rem;
 }
 
 h1 {
-  margin: 18px 0 32px;
-  font-size: clamp(2.3rem, 1.5rem + 3.8vw, 4rem);
-  line-height: 1.12;
-  letter-spacing: -0.025em;
-  text-wrap: balance;
+  margin: 0.5rem 0 1.2rem;
+  font-size: clamp(1.65rem, 4vw, 2.15rem);
+  line-height: 1.3;
 }
 
 h2 {
   margin: 2em 0 0.65em;
-  padding-top: 1em;
-  border-top: 1px solid var(--line);
-  font-size: clamp(1.45rem, 1.2rem + 1.2vw, 2rem);
+  font-size: clamp(1.2rem, 3vw, 1.4rem);
   line-height: 1.3;
 }
 
@@ -94,10 +78,9 @@ table {
   width: 100%;
   margin-block: 1.5rem;
   border-collapse: collapse;
-  font: 0.9em/1.5 "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.9em;
   font-variant-numeric: tabular-nums;
-  background: #faf8f2;
 }
 
 th, td { padding: 0.65em; border-bottom: 1px solid var(--line); }
-th { color: var(--sage); background: #e7e9df; }
+th { background: #f6f6f6; }
